@@ -223,6 +223,11 @@ __marimo__/
 .streamlit/secrets.toml
 
 data/
-dataset/
+
+# Dataset (too large for GitHub, only the instructions are kept)
+dataset/*
+!dataset/README.md
+
+# Model weights (hosted on Hugging Face)
 *.pth
 *.pt
