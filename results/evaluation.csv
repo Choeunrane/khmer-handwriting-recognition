@@ -1,0 +1,5 @@
+model,test_CER,test_WER
+Netra-OCR zero-shot,0.5092,1.5588
+ResNet+Transformer+CTC baseline,0.2774,0.9229
+ResNet+Transformer+CTC pretrain,0.2287,0.8825
+ResNet+Transformer+CTC augmented,0.1970,0.8362
